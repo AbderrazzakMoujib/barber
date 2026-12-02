@@ -25,7 +25,19 @@ const AdminPage = () => {
                 setIsDropdownOpen(false);
             }
         };
-        
+
+        const handleClickOutside = (event) => {
+            if (!event.target.closest('.language-controls')) {
+                setIsDropdownOpen(false);
+            }
+        };
+
+        const handleClickOutside = (event) => {
+            if (!event.target.closest('.language-controls')) {
+                setIsDropdownOpen(false);
+            }
+        };
+
 
         document.addEventListener('click', handleClickOutside);
         return () => document.removeEventListener('click', handleClickOutside);
