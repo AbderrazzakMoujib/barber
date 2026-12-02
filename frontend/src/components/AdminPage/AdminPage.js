@@ -25,6 +25,7 @@ const AdminPage = () => {
                 setIsDropdownOpen(false);
             }
         };
+        
 
         document.addEventListener('click', handleClickOutside);
         return () => document.removeEventListener('click', handleClickOutside);
